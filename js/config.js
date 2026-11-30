@@ -9,5 +9,5 @@
  * no navegador) e pode ficar no site. NUNCA coloque aqui a chave service_role.
  * O passo a passo está no PENDENCIAS.md.
  */
-export const SUPABASE_URL = '';
-export const SUPABASE_ANON_KEY = '';
+export const SUPABASE_URL = 'https://zyuxweivfpapvrhjpglj.supabase.co';
+export const SUPABASE_ANON_KEY = 'sb_publishable_4dDrwJkVVwaBZ_it1eKLlQ_BXNvUNDA';
