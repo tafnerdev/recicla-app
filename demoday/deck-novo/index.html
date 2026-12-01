@@ -236,7 +236,7 @@ body.isfs{padding:0}.isfs .stage{border-radius:0;box-shadow:none}.isfs .hint,.is
 @keyframes wob{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(18deg)}}
 .div{justify-content:center;align-items:flex-start}
 .div h2{font-size:96px}
-.m3dbox{border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.14);box-shadow:0 20px 60px rgba(0,0,0,.35);background:#06140e;position:relative}.m3dbox iframe{width:100%;height:100%;border:0;display:block}.foto3d{height:100%;max-height:660px;min-height:560px}.predio3d{height:620px}.qgrid{gap:18px}.qlink{text-decoration:none;color:inherit;padding:24px 22px;gap:10px;transition:border-color .2s,transform .2s}.qlink:hover{border-color:var(--leaf);transform:translateY(-3px)}.qlink h3{font-size:24px}.voltaq{position:absolute;right:110px;bottom:34px;font:500 15px var(--mono);color:var(--leaf);text-decoration:none;border:1px solid var(--line);padding:8px 14px;border-radius:999px;z-index:5}
+.m3dbox{border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.14);box-shadow:0 20px 60px rgba(0,0,0,.35);background:#06140e;position:relative}.m3dbox iframe,.m3dbox video{width:100%;height:100%;border:0;display:block;object-fit:cover}.m3dbox img.kb{width:100%;height:100%;object-fit:cover;display:block;transform-origin:55% 45%;animation:kb 18s ease-in-out infinite alternate}@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.14) translate(-1.5%,-1%)}}@media (prefers-reduced-motion:reduce){.m3dbox img.kb{animation:none}}.foto3d{aspect-ratio:1400/1080;align-self:center}.predio3d{height:620px}.qgrid{gap:18px}.qlink{text-decoration:none;color:inherit;padding:24px 22px;gap:10px;transition:border-color .2s,transform .2s}.qlink:hover{border-color:var(--leaf);transform:translateY(-3px)}.qlink h3{font-size:24px}.qcol{gap:4px;padding:24px 26px}.qitem{display:flex;justify-content:space-between;align-items:center;padding:11px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--paper);font-size:21px}.qitem:last-child{border-bottom:0}.qitem i{font:500 14px var(--mono);font-style:normal;color:var(--leaf)}.qitem:hover{color:var(--leaf)}.posters{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:6px}.poster{height:440px;border-radius:16px;padding:30px 28px;display:flex;flex-direction:column;gap:16px;box-shadow:0 20px 50px rgba(0,0,0,.35);color:#F5F2EA}.poster .pt-top{font:500 13px var(--mono);letter-spacing:.14em;text-transform:uppercase}.poster .pt-title{font:800 48px/1.02 var(--display);letter-spacing:-.02em}.poster p{font-size:21px;line-height:1.45;margin:0;flex:1}.poster .pt-foot{font:500 13px var(--mono);opacity:.8}.poster[style*="#8BD17C,#5fae58"],.poster[style*="#F2A541"]{color:#0f2a1f}.voltaq{position:absolute;right:110px;bottom:34px;font:500 15px var(--mono);color:var(--leaf);text-decoration:none;border:1px solid var(--line);padding:8px 14px;border-radius:999px;z-index:5}
 .vid{padding:60px 110px 60px 170px;justify-content:center}
 .vwrap{position:relative;width:100%;aspect-ratio:16/9;max-height:100%;border-radius:20px;overflow:hidden;background:#000;box-shadow:0 30px 90px rgba(0,0,0,.5);margin:auto 0}
 .vwrap video{width:100%;height:100%;display:block;object-fit:contain;background:#000}
@@ -301,7 +301,7 @@ body.isfs{padding:0}.isfs .stage{border-radius:0;box-shadow:none}.isfs .hint,.is
   </div>
 </section>
 
-<section class="slide" data-who="Henrique" data-notes="[Mostrar no modelo 3D ao lado.] A solução em uma imagem: em cada andar, uma lixeira de recicláveis e uma de orgânicos, cada uma ligada por um tubo-tobogã à sua central no térreo.">
+<section class="slide" data-who="Henrique" data-notes="A solução em uma imagem: em cada andar, uma lixeira de recicláveis e uma de orgânicos, cada uma ligada por um tubo-tobogã à sua central no térreo.">
   <div class="split">
     <div style="display:flex;flex-direction:column;gap:28px">
       <div class="eyebrow" data-in="1">A solução</div>
@@ -312,7 +312,7 @@ body.isfs{padding:0}.isfs .stage{border-radius:0;box-shadow:none}.isfs .hint,.is
         <div class="pt" data-in="5"><b>3</b><span>Centrais de recicláveis e orgânicos no térreo</span></div>
       </div>
     </div>
-    <div class="m3dbox foto3d limpo3d" data-in="3"><iframe data-src="../modelo-3d.html?direto=1&parada=2" title="Modelo 3D da Recicla Slide" allow="fullscreen"></iframe></div>
+    <div class="m3dbox foto3d" data-in="3"><video src="andar.mp4" autoplay muted loop playsinline aria-label="Corte do andar: as duas lixeiras, os dois tubos-tobogã e as centrais no térreo"></video></div>
   </div>
 </section>
 
@@ -398,7 +398,7 @@ body.isfs{padding:0}.isfs .stage{border-radius:0;box-shadow:none}.isfs .hint,.is
       <div class="card" data-in="5" style="flex-direction:row;align-items:center;gap:24px;max-width:700px"><span class="num" style="font-size:58px;color:var(--org)" data-count="228" data-dec="0" data-suf=" mil">228 mil</span><p>Nosso público: os lançamentos de médio e alto padrão.</p></div>
       <p class="lead" data-in="6" style="font-size:20px">Brasileiros em apartamento: <strong class="w">7,6%</strong> em 2000 → <strong class="leaf">12,5%</strong> em 2022.</p>
     </div>
-    <div class="m3dbox predio3d limpo3d" data-in="4"><iframe data-src="../modelo-3d.html?direto=1" title="Modelo 3D da Recicla Slide" allow="fullscreen"></iframe></div>
+    <div class="m3dbox predio3d" data-in="4"><video src="predio-holo.mp4" autoplay muted loop playsinline></video></div>
   </div>
   <p class="src">Fontes: CBIC, Indicadores Imobiliários Nacionais 2025 (via InfoMoney); IBGE, Censo Demográfico 2022.</p>
 </section>
@@ -459,86 +459,30 @@ body.isfs{padding:0}.isfs .stage{border-radius:0;box-shadow:none}.isfs .hint,.is
   </div>
 </section>
 
-<section class="slide div qidx" data-who="—" data-notes="Para as perguntas da banca: toque na pergunta para abrir a resposta. Em cada resposta, o botão Perguntas volta para cá.">
+<section class="slide qidx" data-who="—" data-notes="Para as perguntas da banca: toque no assunto para abrir a resposta. Em cada resposta, o botão Perguntas volta para cá.">
   <div class="eyebrow" data-in="1">Perguntas</div>
   <h2 data-in="2" style="font-size:56px">Tire suas <span class="leaf">dúvidas</span></h2>
-  <div class="grid c4 qgrid" data-in="3"><a class="card qlink" href="#slide-15" onclick="event.stopPropagation()"><span class="place">Normas e segurança</span><h3>É seguro? E se pegar fogo?</h3></a><a class="card qlink" href="#slide-16" onclick="event.stopPropagation()"><span class="place">Mercado por região</span><h3>Quanto o mercado é grande?</h3></a><a class="card qlink" href="#slide-17" onclick="event.stopPropagation()"><span class="place">A Envac em detalhe</span><h3>Isso já existe lá fora?</h3></a><a class="card qlink" href="#slide-18" onclick="event.stopPropagation()"><span class="place">Concorrência</span><h3>Por que não usar o tubo que já existe nos EUA?</h3></a><a class="card qlink" href="#slide-19" onclick="event.stopPropagation()"><span class="place">Modelo de negócio</span><h3>Como a empresa ganha dinheiro?</h3></a><a class="card qlink" href="#slide-20" onclick="event.stopPropagation()"><span class="place">Preço da instalação</span><h3>Quanto custa a instalação?</h3></a><a class="card qlink" href="#slide-21" onclick="event.stopPropagation()"><span class="place">Manutenção mensal</span><h3>E a manutenção?</h3></a><a class="card qlink" href="#slide-22" onclick="event.stopPropagation()"><span class="place">Custos e lucro</span><h3>Dá lucro?</h3></a></div>
+  <div class="grid c2" data-in="3" style="gap:22px;align-items:start"><div class="card qcol"><span class="place">1 · Números e normas</span><a class="qitem" href="#slide-16" onclick="event.stopPropagation()"><span>O que precisa de dinheiro</span><i>16</i></a><a class="qitem" href="#slide-17" onclick="event.stopPropagation()"><span>Como ganhamos dinheiro</span><i>17</i></a><a class="qitem" href="#slide-18" onclick="event.stopPropagation()"><span>Preço da instalação</span><i>18</i></a><a class="qitem" href="#slide-19" onclick="event.stopPropagation()"><span>Manutenção mensal</span><i>19</i></a><a class="qitem" href="#slide-20" onclick="event.stopPropagation()"><span>Custos e lucro</span><i>20</i></a><a class="qitem" href="#slide-21" onclick="event.stopPropagation()"><span>Normas da ABNT e dos Bombeiros</span><i>21</i></a></div><div class="card qcol"><span class="place">2 · Dúvidas</span><a class="qitem" href="#slide-23" onclick="event.stopPropagation()"><span>Como é usar no dia a dia</span><i>23</i></a><a class="qitem" href="#slide-24" onclick="event.stopPropagation()"><span>Como funciona no prédio</span><i>24</i></a><a class="qitem" href="#slide-25" onclick="event.stopPropagation()"><span>Quem paga e como cresce</span><i>25</i></a><a class="qitem" href="#slide-26" onclick="event.stopPropagation()"><span>O aplicativo e o campeonato</span><i>26</i></a><a class="qitem" href="#slide-27" onclick="event.stopPropagation()"><span>Campanha de conscientização</span><i>27</i></a><a class="qitem" href="#slide-28" onclick="event.stopPropagation()"><span>Tamanho do mercado</span><i>28</i></a><a class="qitem" href="#slide-29" onclick="event.stopPropagation()"><span>A Envac em detalhe</span><i>29</i></a><a class="qitem" href="#slide-30" onclick="event.stopPropagation()"><span>Concorrência nos EUA</span><i>30</i></a></div></div>
 </section>
 
-<section class="slide" data-who="Enrico" data-notes="Para a Recicla Slide existir no Brasil, o projeto segue as regras de incêndio. O tubo não pode ser de plástico: é de aço, que não pega fogo. Os dois tubos ficam dentro de um shaft de alvenaria que segura o fogo por 2 horas. Em cada andar, a boca do tubo tem uma portinhola corta-fogo que fecha sozinha, e o furo na laje é vedado com selagem corta-fogo. As lixeiras ficam no hall de serviço, nunca na escada de emergência. E a central do térreo é uma sala fechada, com porta corta-fogo e ventilação. Tudo entra no projeto aprovado pelo Corpo de Bombeiros, com ART de engenheiro. Um detalhe: o código de obras de cada cidade precisa permitir tubo de lixo, então a gente confere antes de fechar com a construtora.">
-  <div class="eyebrow" data-in="1">Normas brasileiras</div>
-  <h2 data-in="2" style="font-size:52px">Dentro das regras do Corpo de Bombeiros e da ABNT</h2>
-  <table style="font-size:17px">
-    <thead><tr><th style="width:24%">O que a norma pede</th><th>Como a Recicla Slide atende</th><th style="width:25%">Base</th></tr></thead>
-    <tbody>
-      <tr><td class="hl">Tubo que não pega fogo</td><td>Aço galvanizado, liso por dentro. Nada de PVC: plástico acima de 40 mm não pode atravessar a laje sem proteção.</td><td>IT 09, Bombeiros SP</td></tr>
-      <tr><td class="hl">Fogo não sobe de andar</td><td>Os 2 tubos dentro de um shaft de alvenaria que resiste 120 minutos, com selagem corta-fogo em cada laje.</td><td>IT 08 e IT 09 · NBR 14432</td></tr>
-      <tr><td class="hl">Abertura protegida</td><td>Portinhola corta-fogo em cada andar, que fecha sozinha depois do descarte.</td><td>IT 09 (vedadores corta-fogo)</td></tr>
-      <tr><td class="hl">Rota de fuga livre</td><td>Lixeiras no hall de serviço, nunca na escada de emergência nem na antecâmara.</td><td>ABNT NBR 9077</td></tr>
-      <tr><td class="hl">Central segura no térreo</td><td>Sala fechada, com paredes e porta corta-fogo, ventilação, ponto de água e ralo.</td><td>IT 09 · regras municipais</td></tr>
-      <tr><td class="hl">Aprovação</td><td>Entra no projeto de incêndio do prédio (AVCB), com ART, e respeita o código de obras da cidade.</td><td>Decreto 63.911/2018 (SP)</td></tr>
-    </tbody>
-  </table>
-  <p class="callline" data-in="4" style="font-size:24px">Trocamos o material e protegemos cada andar: <mark>nada impede a Recicla Slide de existir.</mark></p>
-  <p class="src">Fontes: Corpo de Bombeiros de SP, Instruções Técnicas 08 e 09 (2019); ABNT NBR 9077 e NBR 14432; Lei 16.642/2017 (Código de Obras de São Paulo).</p>
+<section class="slide div" data-who="—" data-notes="Custos, preços, lucro e as normas que o projeto segue.">
+  <div class="eyebrow" data-in="1">Parte 1</div>
+  <h2 data-in="2" style="font-size:88px">Números<br><span class="leaf">e normas</span></h2>
+  <p class="lead" data-in="3">Custos, preços, lucro e as normas que o projeto segue.</p>
 <a class="voltaq" href="#slide-14" onclick="event.stopPropagation()">← Perguntas</a>
 </section>
 
-<section class="slide" data-who="Enrico" data-notes="O Recicla só entra em prédio novo, então o que importa é quanto se constrói. Em 2025 o Brasil lançou 453 mil unidades residenciais, recorde da série. Cerca de 228 mil são de médio e alto padrão, o nosso público, e mais da metade dos lançamentos está no Sudeste. Morar em apartamento também cresce: eram 8,5% dos brasileiros em 2010 e são 12,5% em 2022. Estimativa nossa, como ordem de grandeza: no prédio de exemplo, de 80 apartamentos, isso dá uns 2.850 prédios por ano, perto de R$ 970 milhões em instalações.">
-  <div class="eyebrow" data-in="1">Mercado</div>
-  <h2 data-in="2">O mercado é o prédio novo</h2>
-  <div class="stats" style="gap:34px;margin-top:0">
-    <div class="stat" data-in="3" style="padding-top:16px"><div class="num leaf" style="font-size:84px">453 mil</div><div class="lbl" style="font-size:19px;margin-top:8px">unidades residenciais lançadas no Brasil em 2025, recorde da série</div></div>
-    <div class="stat" data-in="4" style="padding-top:16px"><div class="num w" style="font-size:84px">228 mil</div><div class="lbl" style="font-size:19px;margin-top:8px">de médio e alto padrão: o público do Recicla</div></div>
-    <div class="stat" data-in="5" style="padding-top:16px"><div class="num org" style="font-size:84px">12,5%</div><div class="lbl" style="font-size:19px;margin-top:8px">dos brasileiros moram em apartamento. Eram 8,5% em 2010</div></div>
+<section class="slide" data-who="Enrico" data-notes="Para onde vai o dinheiro de cada prédio. Em cada andar, gastamos R$ 9.217 com tubos de aço, portinholas corta-fogo, lixeiras com sensor, selagem e mão de obra. Uma vez por prédio, R$ 22.095 com as centrais do térreo e o projeto com ART. Todo mês, R$ 2.110 de manutenção. E para proteger a ideia, as taxas do INPI.">
+  <div class="eyebrow" data-in="1">Financeiro</div>
+  <h2 data-in="2" style="font-size:52px">O que precisa de dinheiro</h2>
+  <div class="grid c4" data-in="3" style="gap:18px">
+    <div class="card"><span class="place">Em cada andar</span><div class="num leaf" style="font-size:52px;line-height:1">R$ 9.217</div><ul><li>2 tubos de aço galvanizado</li><li>2 portinholas corta-fogo</li><li>2 lixeiras com sensor de pé</li><li>Selagem da laje e mão de obra</li></ul></div>
+    <div class="card"><span class="place">Uma vez por prédio</span><div class="num leaf" style="font-size:52px;line-height:1">R$ 22.095</div><ul><li>Centrais: 5 contêineres, portas corta-fogo e ventilação</li><li>Projeto, ART, projeto de incêndio e treinamento</li></ul></div>
+    <div class="card"><span class="place">Todo mês</span><div class="num leaf" style="font-size:52px;line-height:1">R$ 2.110</div><ul><li>Limpeza dos tubos a cada 3 meses</li><li>Pilhas dos sensores</li><li>Peças de reserva e inspeção</li><li>Suporte e relatório</li></ul></div>
+    <div class="card"><span class="place">Proteger a ideia</span><div class="num leaf" style="font-size:52px;line-height:1">R$ 850</div><ul><li>Modelo de utilidade no INPI: cerca de R$ 410</li><li>Marca Recicla Slide: cerca de R$ 440</li></ul></div>
   </div>
-  <div class="n" data-in="5" style="letter-spacing:.14em;margin-top:6px">LANÇAMENTOS DE 2025 POR REGIÃO</div>
-  <div class="cities" style="gap:16px;margin-top:0">
-    <div class="city" data-in="6"><span class="num leaf" style="font-size:50px">248 mil</span><div class="bar"><i style="--w:54.8%"></i></div><span class="nm">Sudeste · 55%</span></div>
-    <div class="city" data-in="7"><span class="num leaf" style="font-size:50px">92 mil</span><div class="bar"><i style="--w:20.2%"></i></div><span class="nm">Sul · 20%</span></div>
-    <div class="city" data-in="8"><span class="num leaf" style="font-size:50px">77 mil</span><div class="bar"><i style="--w:16.9%"></i></div><span class="nm">Nordeste · 17%</span></div>
-  </div>
-  <p class="lead" data-in="8" style="font-size:20px;max-width:1200px">Capitais mais atrativas para lançar prédios: <b class="w">Curitiba, Goiânia e São Paulo</b>, cada uma líder em uma faixa de renda.</p>
-  <p class="src">Fontes: CBIC, Indicadores Imobiliários Nacionais, 4º tri de 2025 · IBGE, Censos 2010 e 2022, via Abrainc · IDI Brasil (CBIC), 1º tri de 2025.</p>
-<a class="voltaq" href="#slide-14" onclick="event.stopPropagation()">← Perguntas</a>
-</section>
-
-<section class="slide" data-who="Pedro Agnelo" data-notes="O maior exemplo é a Envac, uma empresa da Suécia. Ela instalou o primeiro sistema de lixo por tubo do mundo em 1961, num hospital, e em 1965 o primeiro num bairro de casas. Hoje os tubos da Envac são padrão em bairros novos de 44 cidades, como Seul, Barcelona e Doha. Só em Estocolmo são mais de 100 sistemas, para cerca de 120 mil casas. E o mais importante: o morador já separa na entrada, com uma boca para orgânicos, outra para recicláveis e outra para o resto. A Recicla Slide leva essa mesma ideia para dentro do prédio brasileiro, só com a gravidade.">
-  <div class="split" style="grid-template-columns:1fr 520px">
-    <div style="display:flex;flex-direction:column;gap:22px">
-      <div class="eyebrow" data-in="1">Lá fora · Suécia</div>
-      <h2 data-in="2" style="font-size:58px">Envac: mais de 60 anos de lixo por tubo</h2>
-      <div class="points" style="gap:20px">
-        <div class="pt" data-in="3"><b>1</b><span><strong>Pioneira.</strong> Primeiro sistema do mundo em <span class="leaf num">1961</span>, num hospital sueco; em 1965, o primeiro bairro residencial.</span></div>
-        <div class="pt" data-in="4"><b>2</b><span><strong>Virou padrão.</strong> Tubos em bairros novos de <span class="leaf num">44 cidades</span>, como Seul, Barcelona e Doha.</span></div>
-        <div class="pt" data-in="5"><b>3</b><span><strong>Separa na entrada.</strong> Uma boca para orgânicos, outra para recicláveis e outra para o resto.</span></div>
-      </div>
-      <p class="callline" data-in="6" style="font-size:26px">A Recicla Slide leva a mesma ideia para dentro do prédio, <mark>só com a gravidade.</mark></p>
-    </div>
-    <div style="display:flex;flex-direction:column;gap:22px;align-self:center" data-in="4">
-      <div class="card hot"><div class="shine"></div><span class="place">Estocolmo</span><div class="num leaf" style="font-size:96px;line-height:1">100+</div><p style="font-size:21px">sistemas por tubo em funcionamento.</p></div>
-      <div class="card"><div class="shine"></div><span class="place">Casas atendidas</span><div class="num" style="font-size:96px;line-height:1">120 mil</div><p style="font-size:21px">só na capital sueca, com entradas separadas.</p></div>
-    </div>
-  </div>
-  <p class="src">Fontes: Quartz (2020), sobre a Envac em Estocolmo e no mundo; histórico da Envac AB (primeiros sistemas em 1961 e 1965).</p>
-<a class="voltaq" href="#slide-14" onclick="event.stopPropagation()">← Perguntas</a>
-</section>
-
-<section class="slide" data-who="Enrico" data-notes="Como nos diferenciamos do que existe nos Estados Unidos. Lá, o tubo de reciclagem mais comum, como o da Chutes International, é um tubo só: o morador escolhe o tipo de lixo num painel, abre a porta com a mão e uma peça mecânica lá embaixo desvia para o contêiner certo. Na Recicla Slide são dois tubos, um para cada resíduo: nada se mistura e não tem peça móvel para quebrar. E o morador só passa o pé, sem encostar em nada.">
-  <div class="eyebrow" data-in="1">Concorrência</div>
-  <h2 data-in="2">Como nos diferenciamos</h2>
-  <table style="font-size:23px">
-    <thead><tr><th style="width:22%"></th><th>Nos Estados Unidos</th><th class="us">Com a Recicla Slide</th></tr></thead>
-    <tbody>
-      <tr><td>O que é</td><td>Um tubo só, com seletor</td><td class="us check">Dois tubos-tobogã</td></tr>
-      <tr><td>Como separa</td><td>Uma peça mecânica desvia o lixo lá embaixo</td><td class="us check">Um tubo para cada resíduo</td></tr>
-      <tr><td>O que o morador faz</td><td>Escolhe no painel e abre a porta com a mão</td><td class="us check">Passa o pé: a tampa abre</td></tr>
-      <tr><td>Risco de misturar</td><td>Se o seletor falha, tudo se mistura</td><td class="us check">Os tubos nunca se encontram</td></tr>
-      <tr><td>Manutenção</td><td>Motor e peças móveis dentro do tubo</td><td class="us check">Sem peça móvel no tubo</td></tr>
-    </tbody>
-  </table>
-  <p class="callline" data-in="4" style="font-size:26px">Lá, uma máquina separa. Aqui, <mark>o próprio desenho separa</mark>: dois tubos e as mãos livres.</p>
-  <p class="src">Fonte: Chutes International, EUA (catálogos BIMobject e Sweets).</p>
+  <p class="callline" data-in="4" style="font-size:26px">Prédio de 20 andares: <mark>R$ 206.435 de custo na instalação</mark>, pago pela construtora no preço de R$ 340 mil.</p>
+  <p class="src">Estimativa com preços de mercado de 2026, antes de impostos e salários da equipe. Detalhes nos próximos slides.</p>
 <a class="voltaq" href="#slide-14" onclick="event.stopPropagation()">← Perguntas</a>
 </section>
 
@@ -623,6 +567,140 @@ body.isfs{padding:0}.isfs .stage{border-radius:0;box-shadow:none}.isfs .hint,.is
   <div style="display:flex;gap:40px;align-items:flex-end;margin-top:10px" data-in="4"><span class="num leaf big" style="font-size:112px" data-count="22680" data-dec="0" data-pre="R$ ">R$ 22.680</span><p class="lead" style="font-size:22px;padding-bottom:14px">de lucro bruto por ano, por prédio, só com a manutenção mensal, depois do primeiro ano.</p></div>
   <div class="sticker">40% de margem</div>
   <p class="src">Estimativa antes de impostos e salários da equipe. % = lucro bruto ÷ valor recebido.</p>
+<a class="voltaq" href="#slide-14" onclick="event.stopPropagation()">← Perguntas</a>
+</section>
+
+<section class="slide" data-who="Enrico" data-notes="Para a Recicla Slide existir no Brasil, o projeto segue as regras de incêndio. O tubo não pode ser de plástico: é de aço, que não pega fogo. Os dois tubos ficam dentro de um shaft de alvenaria que segura o fogo por 2 horas. Em cada andar, a boca do tubo tem uma portinhola corta-fogo que fecha sozinha, e o furo na laje é vedado com selagem corta-fogo. As lixeiras ficam no hall de serviço, nunca na escada de emergência. E a central do térreo é uma sala fechada, com porta corta-fogo e ventilação. Tudo entra no projeto aprovado pelo Corpo de Bombeiros, com ART de engenheiro. Um detalhe: o código de obras de cada cidade precisa permitir tubo de lixo, então a gente confere antes de fechar com a construtora.">
+  <div class="eyebrow" data-in="1">Normas brasileiras</div>
+  <h2 data-in="2" style="font-size:52px">Dentro das regras do Corpo de Bombeiros e da ABNT</h2>
+  <table style="font-size:17px">
+    <thead><tr><th style="width:24%">O que a norma pede</th><th>Como a Recicla Slide atende</th><th style="width:25%">Base</th></tr></thead>
+    <tbody>
+      <tr><td class="hl">Tubo que não pega fogo</td><td>Aço galvanizado, liso por dentro. Nada de PVC: plástico acima de 40 mm não pode atravessar a laje sem proteção.</td><td>IT 09, Bombeiros SP</td></tr>
+      <tr><td class="hl">Fogo não sobe de andar</td><td>Os 2 tubos dentro de um shaft de alvenaria que resiste 120 minutos, com selagem corta-fogo em cada laje.</td><td>IT 08 e IT 09 · NBR 14432</td></tr>
+      <tr><td class="hl">Abertura protegida</td><td>Portinhola corta-fogo em cada andar, que fecha sozinha depois do descarte.</td><td>IT 09 (vedadores corta-fogo)</td></tr>
+      <tr><td class="hl">Rota de fuga livre</td><td>Lixeiras no hall de serviço, nunca na escada de emergência nem na antecâmara.</td><td>ABNT NBR 9077</td></tr>
+      <tr><td class="hl">Central segura no térreo</td><td>Sala fechada, com paredes e porta corta-fogo, ventilação, ponto de água e ralo.</td><td>IT 09 · regras municipais</td></tr>
+      <tr><td class="hl">Aprovação</td><td>Entra no projeto de incêndio do prédio (AVCB), com ART, e respeita o código de obras da cidade.</td><td>Decreto 63.911/2018 (SP)</td></tr>
+    </tbody>
+  </table>
+  <p class="callline" data-in="4" style="font-size:24px">Trocamos o material e protegemos cada andar: <mark>nada impede a Recicla Slide de existir.</mark></p>
+  <p class="src">Fontes: Corpo de Bombeiros de SP, Instruções Técnicas 08 e 09 (2019); ABNT NBR 9077 e NBR 14432; Lei 16.642/2017 (Código de Obras de São Paulo).</p>
+<a class="voltaq" href="#slide-14" onclick="event.stopPropagation()">← Perguntas</a>
+</section>
+
+<section class="slide div" data-who="—" data-notes="Respostas prontas, o aplicativo e a campanha de conscientização.">
+  <div class="eyebrow" data-in="1">Parte 2</div>
+  <h2 data-in="2" style="font-size:88px">Tire suas<br><span class="leaf">dúvidas</span></h2>
+  <p class="lead" data-in="3">Respostas prontas, o aplicativo e a campanha de conscientização.</p>
+<a class="voltaq" href="#slide-14" onclick="event.stopPropagation()">← Perguntas</a>
+</section>
+
+<section class="slide" data-who="Henrique" data-notes="Respostas prontas para a banca. Leia a pergunta e responda com as suas palavras, em até 20 segundos.">
+  <div class="eyebrow" data-in="1">Dúvidas · no dia a dia</div>
+  <h2 data-in="2" style="font-size:50px">Como é usar</h2>
+  <div class="grid c3" data-in="3" style="gap:20px"><div class="card" style="padding:28px 26px;gap:12px"><h3 style="font-size:26px">E se o morador jogar no tubo errado?</h3><p style="font-size:20px;line-height:1.45">Cada lixeira tem cor e símbolo: verde para recicláveis, laranja para orgânicos. A campanha e o campeonato do app ensinam a separar, e o relatório mensal mostra onde está errando.</p></div><div class="card" style="padding:28px 26px;gap:12px"><h3 style="font-size:26px">O saco pode entupir ou estourar?</h3><p style="font-size:20px;line-height:1.45">O tubo é um tobogã em espiral: o saco desliza em vez de despencar. Na simulação do nosso modelo 3D, chega a 16 km/h; num tubo reto, seriam 65 km/h.</p></div><div class="card" style="padding:28px 26px;gap:12px"><h3 style="font-size:26px">E o cheiro?</h3><p style="font-size:20px;line-height:1.45">O lixo desce em saco fechado, a tampa e a portinhola fecham sozinhas, os tubos são limpos a cada 3 meses e a central é fechada, ventilada, com ponto de água e ralo.</p></div><div class="card" style="padding:28px 26px;gap:12px"><h3 style="font-size:26px">Precisa de energia?</h3><p style="font-size:20px;line-height:1.45">O lixo desce só pela gravidade. A lixeira usa pilhas no sensor do pé, trocadas a cada 3 meses pela nossa manutenção.</p></div><div class="card" style="padding:28px 26px;gap:12px"><h3 style="font-size:26px">E vidro, caixa grande ou entulho?</h3><p style="font-size:20px;line-height:1.45">A ideia é que a lixeira receba o lixo do dia a dia, em saco. Volumes grandes e entulho seguem pela coleta normal do prédio.</p></div><div class="card" style="padding:28px 26px;gap:12px"><h3 style="font-size:26px">É higiênico?</h3><p style="font-size:20px;line-height:1.45">Ninguém encosta na tampa: ela abre com o pé. E o morador não precisa descer com sacolas pelo elevador.</p></div></div>
+<a class="voltaq" href="#slide-14" onclick="event.stopPropagation()">← Perguntas</a>
+</section>
+
+<section class="slide" data-who="Lorenzo" data-notes="Respostas prontas para a banca. Leia a pergunta e responda com as suas palavras, em até 20 segundos.">
+  <div class="eyebrow" data-in="1">Dúvidas · no prédio</div>
+  <h2 data-in="2" style="font-size:50px">Como funciona no prédio</h2>
+  <div class="grid c3" data-in="3" style="gap:20px"><div class="card" style="padding:28px 26px;gap:12px"><h3 style="font-size:26px">Funciona em prédio que já existe?</h3><p style="font-size:20px;line-height:1.45">Não. O sistema entra durante a obra, no projeto do prédio, sem quebrar paredes. Por isso o foco é o prédio novo.</p></div><div class="card" style="padding:28px 26px;gap:12px"><h3 style="font-size:26px">Ocupa muito espaço?</h3><p style="font-size:20px;line-height:1.45">Os dois tubos ficam dentro de um shaft no hall de serviço, e as centrais ficam no térreo, numa sala fechada.</p></div><div class="card" style="padding:28px 26px;gap:12px"><h3 style="font-size:26px">E se pegar fogo?</h3><p style="font-size:20px;line-height:1.45">Tubo de aço, que não pega fogo, dentro de um shaft que resiste 120 minutos, com portinhola corta-fogo em cada andar e selagem nas lajes. Tudo entra no projeto de incêndio (AVCB).</p></div><div class="card" style="padding:28px 26px;gap:12px"><h3 style="font-size:26px">Quem tira o lixo da central?</h3><p style="font-size:20px;line-height:1.45">O zelador, como hoje. Os recicláveis vão para a coleta seletiva ou cooperativa, e os orgânicos para a coleta comum.</p></div><div class="card" style="padding:28px 26px;gap:12px"><h3 style="font-size:26px">Quem faz a manutenção?</h3><p style="font-size:20px;line-height:1.45">A Recicla Slide: limpeza dos tubos, troca de pilhas, inspeção das portinholas, suporte e relatório, incluídos nos R$ 50 por apartamento.</p></div><div class="card" style="padding:28px 26px;gap:12px"><h3 style="font-size:26px">E se uma lixeira quebrar?</h3><p style="font-size:20px;line-height:1.45">A manutenção mensal já tem uma reserva para troca de peças, sem cobrança extra.</p></div></div>
+<a class="voltaq" href="#slide-14" onclick="event.stopPropagation()">← Perguntas</a>
+</section>
+
+<section class="slide" data-who="Enrico" data-notes="Respostas prontas para a banca. Leia a pergunta e responda com as suas palavras, em até 20 segundos.">
+  <div class="eyebrow" data-in="1">Dúvidas · o negócio</div>
+  <h2 data-in="2" style="font-size:50px">Quem paga e como cresce</h2>
+  <div class="grid c3" data-in="3" style="gap:20px"><div class="card" style="padding:28px 26px;gap:12px"><h3 style="font-size:26px">Quem paga?</h3><p style="font-size:20px;line-height:1.45">A construtora paga a instalação e embute no preço do apartamento. O condomínio paga R$ 50 por apartamento por mês de manutenção.</p></div><div class="card" style="padding:28px 26px;gap:12px"><h3 style="font-size:26px">Por que a construtora compraria?</h3><p style="font-size:20px;line-height:1.45">É um item de alto padrão para o lançamento e ajuda em selos de construção sustentável. Custa 0,35% do preço de um apartamento de 100 m² em São Paulo.</p></div><div class="card" style="padding:28px 26px;gap:12px"><h3 style="font-size:26px">Por que ninguém fez isso no Brasil?</h3><p style="font-size:20px;line-height:1.45">Lá fora é comum, mas aqui não achamos empresa com um tubo para cada resíduo.</p></div><div class="card" style="padding:28px 26px;gap:12px"><h3 style="font-size:26px">A ideia está protegida?</h3><p style="font-size:20px;line-height:1.45">Fizemos a busca de anterioridade. O próximo passo é o modelo de utilidade no INPI, por 15 anos, e o registro da marca.</p></div><div class="card" style="padding:28px 26px;gap:12px"><h3 style="font-size:26px">Como vocês vão começar?</h3><p style="font-size:20px;line-height:1.45">Com um piloto numa obra de construtora parceira e fabricantes fazendo as peças sob medida.</p></div><div class="card" style="padding:28px 26px;gap:12px"><h3 style="font-size:26px">Dá lucro?</h3><p style="font-size:20px;line-height:1.45">Na estimativa, 39% de margem na instalação e 47% na manutenção mensal, antes de impostos e salários.</p></div></div>
+<a class="voltaq" href="#slide-14" onclick="event.stopPropagation()">← Perguntas</a>
+</section>
+
+<section class="slide" data-who="Artur" data-notes="O app é a parte que conscientiza. Cada descarte vale ponto para o andar e todo mundo vê o ranking no app e no elevador. No fim do mês, o andar que mais separou ganha uma recompensa. Isso ainda é uma ideia: a recompensa e as regras vão ser definidas com cada condomínio e podem mudar.">
+  <div class="split" style="grid-template-columns:1fr 420px">
+    <div style="display:flex;flex-direction:column;gap:24px">
+      <div class="eyebrow" data-in="1">Dúvidas · o aplicativo</div>
+      <h2 data-in="2" style="font-size:54px">Separar vira um <span class="leaf">campeonato</span> entre os andares</h2>
+      <div class="points" style="gap:18px">
+        <div class="pt" data-in="3"><b>1</b><span><strong>Objetivo: conscientizar.</strong> Quem vê o próprio andar no ranking separa mais e melhor.</span></div>
+        <div class="pt" data-in="4"><b>2</b><span><strong>Cada descarte vale ponto</strong> para o andar, ao vivo, no app e no display do elevador.</span></div>
+        <div class="pt" data-in="5"><b>3</b><span><strong>O andar vencedor do mês ganha uma recompensa</strong>, a definir com o condomínio: por exemplo, uma noite de pizza no salão de festas ou brindes de parceiros.</span></div>
+      </div>
+      <div class="card" data-in="6" style="flex-direction:row;align-items:center;gap:18px;border-color:var(--org);max-width:760px"><span class="num" style="font-size:40px;color:var(--org)">!</span><p style="font-size:19px"><strong class="w">Ainda é uma ideia, não uma certeza.</strong> Regras, pontos e recompensas podem mudar depois de testar com moradores.</p></div>
+    </div>
+    <div class="m3dbox" data-in="4" style="height:640px;align-self:center;border-radius:36px"><img src="app-ranking.jpg" alt="Tela do app com o ranking dos andares" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block"></div>
+  </div>
+<a class="voltaq" href="#slide-14" onclick="event.stopPropagation()">← Perguntas</a>
+</section>
+
+<section class="slide" data-who="Caio" data-notes="Junto com o sistema, uma campanha de conscientização: pôsteres no elevador, no hall de serviço e nas áreas comuns, ensinando o que vai em cada lixeira e chamando para o campeonato. Estes são modelos; a arte final pode mudar.">
+  <div class="eyebrow" data-in="1">Dúvidas · conscientização</div>
+  <h2 data-in="2" style="font-size:50px">Campanha de conscientização no prédio</h2>
+  <p class="lead" data-in="3" style="max-width:1200px">Pôsteres no elevador, no hall de serviço e nas áreas comuns: o que vai em cada lixeira e o convite para o campeonato. <span class="w">Modelos para discussão, a arte final pode mudar.</span></p>
+  <div class="posters" data-in="4">
+    <div class="poster" style="background:linear-gradient(160deg,#1d4a33,#0f2a1f)"><span class="pt-top" style="color:#8BD17C">Recicla Slide · seu andar</span><div class="pt-title">Verde ou <span style="color:#F2A541">laranja</span>?</div><p><b style="color:#8BD17C">Verde: recicláveis.</b> Plástico, papel, metal e vidro.<br><b style="color:#F2A541">Laranja: orgânicos.</b> Restos de comida, cascas e borra de café.</p><span class="pt-foot">Na dúvida, olhe o símbolo na tampa.</span></div>
+    <div class="poster" style="background:linear-gradient(160deg,#8BD17C,#5fae58)"><span class="pt-top" style="color:#0f2a1f">Sem encostar em nada</span><div class="pt-title">Passou o pé,<br>abriu.</div><p>Seu lixo desce sozinho pelo tubo-tobogã até a central. Sem sacola no elevador.</p><span class="pt-foot">Recicla Slide</span></div>
+    <div class="poster" style="background:linear-gradient(160deg,#F2A541,#d9822b)"><span class="pt-top" style="color:#2a1606">Campeonato do mês</span><div class="pt-title">Seu andar está<br>em 3º lugar.</div><p>Cada descarte separado vale ponto. O andar que mais separar no mês ganha a recompensa.</p><span class="pt-foot">Veja o ranking no app e no elevador</span></div>
+  </div>
+<a class="voltaq" href="#slide-14" onclick="event.stopPropagation()">← Perguntas</a>
+</section>
+
+<section class="slide" data-who="Enrico" data-notes="O Recicla só entra em prédio novo, então o que importa é quanto se constrói. Em 2025 o Brasil lançou 453 mil unidades residenciais, recorde da série. Cerca de 228 mil são de médio e alto padrão, o nosso público, e mais da metade dos lançamentos está no Sudeste. Morar em apartamento também cresce: eram 8,5% dos brasileiros em 2010 e são 12,5% em 2022. Estimativa nossa, como ordem de grandeza: no prédio de exemplo, de 80 apartamentos, isso dá uns 2.850 prédios por ano, perto de R$ 970 milhões em instalações.">
+  <div class="eyebrow" data-in="1">Mercado</div>
+  <h2 data-in="2">O mercado é o prédio novo</h2>
+  <div class="stats" style="gap:34px;margin-top:0">
+    <div class="stat" data-in="3" style="padding-top:16px"><div class="num leaf" style="font-size:84px">453 mil</div><div class="lbl" style="font-size:19px;margin-top:8px">unidades residenciais lançadas no Brasil em 2025, recorde da série</div></div>
+    <div class="stat" data-in="4" style="padding-top:16px"><div class="num w" style="font-size:84px">228 mil</div><div class="lbl" style="font-size:19px;margin-top:8px">de médio e alto padrão: o público do Recicla</div></div>
+    <div class="stat" data-in="5" style="padding-top:16px"><div class="num org" style="font-size:84px">12,5%</div><div class="lbl" style="font-size:19px;margin-top:8px">dos brasileiros moram em apartamento. Eram 8,5% em 2010</div></div>
+  </div>
+  <div class="n" data-in="5" style="letter-spacing:.14em;margin-top:6px">LANÇAMENTOS DE 2025 POR REGIÃO</div>
+  <div class="cities" style="gap:16px;margin-top:0">
+    <div class="city" data-in="6"><span class="num leaf" style="font-size:50px">248 mil</span><div class="bar"><i style="--w:54.8%"></i></div><span class="nm">Sudeste · 55%</span></div>
+    <div class="city" data-in="7"><span class="num leaf" style="font-size:50px">92 mil</span><div class="bar"><i style="--w:20.2%"></i></div><span class="nm">Sul · 20%</span></div>
+    <div class="city" data-in="8"><span class="num leaf" style="font-size:50px">77 mil</span><div class="bar"><i style="--w:16.9%"></i></div><span class="nm">Nordeste · 17%</span></div>
+  </div>
+  <p class="lead" data-in="8" style="font-size:20px;max-width:1200px">Capitais mais atrativas para lançar prédios: <b class="w">Curitiba, Goiânia e São Paulo</b>, cada uma líder em uma faixa de renda.</p>
+  <p class="src">Fontes: CBIC, Indicadores Imobiliários Nacionais, 4º tri de 2025 · IBGE, Censos 2010 e 2022, via Abrainc · IDI Brasil (CBIC), 1º tri de 2025.</p>
+<a class="voltaq" href="#slide-14" onclick="event.stopPropagation()">← Perguntas</a>
+</section>
+
+<section class="slide" data-who="Pedro Agnelo" data-notes="O maior exemplo é a Envac, uma empresa da Suécia. Ela instalou o primeiro sistema de lixo por tubo do mundo em 1961, num hospital, e em 1965 o primeiro num bairro de casas. Hoje os tubos da Envac são padrão em bairros novos de 44 cidades, como Seul, Barcelona e Doha. Só em Estocolmo são mais de 100 sistemas, para cerca de 120 mil casas. E o mais importante: o morador já separa na entrada, com uma boca para orgânicos, outra para recicláveis e outra para o resto. A Recicla Slide leva essa mesma ideia para dentro do prédio brasileiro, só com a gravidade.">
+  <div class="split" style="grid-template-columns:1fr 520px">
+    <div style="display:flex;flex-direction:column;gap:22px">
+      <div class="eyebrow" data-in="1">Lá fora · Suécia</div>
+      <h2 data-in="2" style="font-size:58px">Envac: mais de 60 anos de lixo por tubo</h2>
+      <div class="points" style="gap:20px">
+        <div class="pt" data-in="3"><b>1</b><span><strong>Pioneira.</strong> Primeiro sistema do mundo em <span class="leaf num">1961</span>, num hospital sueco; em 1965, o primeiro bairro residencial.</span></div>
+        <div class="pt" data-in="4"><b>2</b><span><strong>Virou padrão.</strong> Tubos em bairros novos de <span class="leaf num">44 cidades</span>, como Seul, Barcelona e Doha.</span></div>
+        <div class="pt" data-in="5"><b>3</b><span><strong>Separa na entrada.</strong> Uma boca para orgânicos, outra para recicláveis e outra para o resto.</span></div>
+      </div>
+      <p class="callline" data-in="6" style="font-size:26px">A Recicla Slide leva a mesma ideia para dentro do prédio, <mark>só com a gravidade.</mark></p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:22px;align-self:center" data-in="4">
+      <div class="card hot"><div class="shine"></div><span class="place">Estocolmo</span><div class="num leaf" style="font-size:96px;line-height:1">100+</div><p style="font-size:21px">sistemas por tubo em funcionamento.</p></div>
+      <div class="card"><div class="shine"></div><span class="place">Casas atendidas</span><div class="num" style="font-size:96px;line-height:1">120 mil</div><p style="font-size:21px">só na capital sueca, com entradas separadas.</p></div>
+    </div>
+  </div>
+  <p class="src">Fontes: Quartz (2020), sobre a Envac em Estocolmo e no mundo; histórico da Envac AB (primeiros sistemas em 1961 e 1965).</p>
+<a class="voltaq" href="#slide-14" onclick="event.stopPropagation()">← Perguntas</a>
+</section>
+
+<section class="slide" data-who="Enrico" data-notes="Como nos diferenciamos do que existe nos Estados Unidos. Lá, o tubo de reciclagem mais comum, como o da Chutes International, é um tubo só: o morador escolhe o tipo de lixo num painel, abre a porta com a mão e uma peça mecânica lá embaixo desvia para o contêiner certo. Na Recicla Slide são dois tubos, um para cada resíduo: nada se mistura e não tem peça móvel para quebrar. E o morador só passa o pé, sem encostar em nada.">
+  <div class="eyebrow" data-in="1">Concorrência</div>
+  <h2 data-in="2">Como nos diferenciamos</h2>
+  <table style="font-size:23px">
+    <thead><tr><th style="width:22%"></th><th>Nos Estados Unidos</th><th class="us">Com a Recicla Slide</th></tr></thead>
+    <tbody>
+      <tr><td>O que é</td><td>Um tubo só, com seletor</td><td class="us check">Dois tubos-tobogã</td></tr>
+      <tr><td>Como separa</td><td>Uma peça mecânica desvia o lixo lá embaixo</td><td class="us check">Um tubo para cada resíduo</td></tr>
+      <tr><td>O que o morador faz</td><td>Escolhe no painel e abre a porta com a mão</td><td class="us check">Passa o pé: a tampa abre</td></tr>
+      <tr><td>Risco de misturar</td><td>Se o seletor falha, tudo se mistura</td><td class="us check">Os tubos nunca se encontram</td></tr>
+      <tr><td>Manutenção</td><td>Motor e peças móveis dentro do tubo</td><td class="us check">Sem peça móvel no tubo</td></tr>
+    </tbody>
+  </table>
+  <p class="callline" data-in="4" style="font-size:26px">Lá, uma máquina separa. Aqui, <mark>o próprio desenho separa</mark>: dois tubos e as mãos livres.</p>
+  <p class="src">Fonte: Chutes International, EUA (catálogos BIMobject e Sweets).</p>
 <a class="voltaq" href="#slide-14" onclick="event.stopPropagation()">← Perguntas</a>
 </section>
 
