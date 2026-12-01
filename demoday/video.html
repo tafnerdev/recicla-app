@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recicla Slide · vídeo</title>
+<style>
+  html,body{margin:0;height:100%;background:#030605;overflow:hidden;font-family:system-ui,sans-serif;color:#ECF2EE}
+  video{position:fixed;inset:0;width:100%;height:100%;object-fit:contain;background:#030605}
+  #play{position:fixed;inset:0;display:grid;place-items:center;background:rgba(3,6,5,.55);cursor:pointer;border:0;color:inherit;font:inherit}
+  #play span{display:flex;align-items:center;gap:18px;padding:22px 34px;border:1px solid rgba(95,214,255,.5);border-radius:999px;font-size:24px;letter-spacing:.02em;background:rgba(3,6,5,.6)}
+  #play i{width:0;height:0;border-left:20px solid #8BD17C;border-top:12px solid transparent;border-bottom:12px solid transparent}
+  #play[hidden]{display:none}
+  #dica{position:fixed;right:20px;bottom:14px;font-size:13px;color:#8A9892;opacity:.0;transition:opacity .4s}
+  body:hover #dica{opacity:.8}
+  a#volta{position:fixed;left:18px;top:14px;color:#8A9892;text-decoration:none;font-size:14px;opacity:0;transition:opacity .4s}
+  body:hover a#volta{opacity:.9}
+</style>
+</head>
+<body>
+<video id="v" src="deck/recicla-lancamento.mp4" playsinline preload="auto"></video>
+<button id="play" aria-label="Tocar o vídeo"><span><i></i>Tocar o vídeo</span></button>
+<a id="volta" href="index.html">← Central</a>
+<div id="dica">Espaço: tocar/pausar · F: tela cheia · R: recomeçar</div>
+<script>
+const v = document.getElementById('v'), b = document.getElementById('play');
+function tocar(){ b.hidden = true; v.play().catch(()=>{ b.hidden = false; }); }
+b.onclick = () => { tocar(); if (!document.fullscreenElement) document.documentElement.requestFullscreen?.().catch(()=>{}); };
+v.onclick = () => v.paused ? tocar() : v.pause();
+v.onended = () => { b.hidden = false; v.currentTime = 0; };
+addEventListener('keydown', e => {
+  if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); v.paused ? tocar() : v.pause(); }
+  if (e.key === 'f' || e.key === 'F') document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+  if (e.key === 'r' || e.key === 'R') { v.currentTime = 0; tocar(); }
+  if (e.key === 'Escape' && !document.fullscreenElement) location.href = 'index.html';
+});
+</script>
+</body>
+</html>
